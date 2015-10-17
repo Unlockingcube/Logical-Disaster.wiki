@@ -39,8 +39,9 @@ Variables:
 	* -String QuestName;
 * 	-LinkList of QuestTarget;
 * 	-Int QuestStep;
+
 Methods:
-	* -Public void addQuestTarget(); --should almost never be used accept for dynamic quest
+* -Public void addQuestTarget(); --should almost never be used accept for dynamic quest
 * 	-Public Int GetQuestStep();
 
 qetQuestStep organizes collection stages to prevent picking up item before need
