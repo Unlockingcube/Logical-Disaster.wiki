@@ -12,8 +12,8 @@ Variables:
 -String Owner; //multiplayer use only
 
 Methods:
-	-Void OnGui(this class handles rending of Class UI)
-	-Static Void AddQuest(Quest addTarget);
+-Void OnGui(this class handles rending of Class UI)
+-Static Void AddQuest(Quest addTarget);
 
 Simply Add QuestTarget to the end of the LinkList, does not check if the quest is in the list, assumes the objects calling this switch off after adding.
 	-Static Void RemoveQuest(int target)
