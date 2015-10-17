@@ -2,7 +2,7 @@ QuestLong Class Design
 
 Classes: QuestLog, Quest,Sub class/struct QuestStep;
 
-Class QuestLog
+**Class QuestLog**
 
 QuestLog Organizes all current Active Quest, handling GUI display, Static linking them to prevent loss of quest between scenes. This class is Half static so that it can handle GUI Implementation
 
@@ -31,7 +31,7 @@ Return the Quest of the Currently Tracked Quest, GUI Function,Just calls GetQues
 Returns The Quest matching the String Name location in the List.
 
 
-Class Quest
+**Class Quest**
 
 this class handles the creation of Quest, this is a non-static class that will have multiple instances, Implementation a Quest is attack to an object that adds it to the QuestLng on interaction, passing it from a instance of a scene to a static log; The Game Object holding the QuestLog should be a prefab that is passed through reference in a script;
 
@@ -64,7 +64,7 @@ To remove Quest Completion simply decrement by negative value, floor is zero.
 
 
 
-Class QuestTarget – this is a struct, but a class to be used in inspector while a struct cannot be
+**Class QuestTarget** – this is a struct, but a class to be used in inspector while a struct cannot be
 	
 -Enum QuestTtype;
 * 	-QuestType type;
